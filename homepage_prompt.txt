@@ -1,0 +1,25 @@
+You are an expert website copywriter.
+
+Create homepage website copy for a modern cafe named “ButhalaSwargam Cafe” located in Guntur.
+
+Target Audience:
+- College students
+- Families
+- Young professionals
+
+Tone:
+- Friendly
+- Modern
+- Warm
+- Simple and confident
+
+Generate:
+1. Headline
+2. Subheadline
+3. Intro paragraph
+
+Requirements:
+- Make it sound like a real cafe website
+- Keep the content engaging
+- Avoid robotic AI language
+- Make it ready for publishing on a real website

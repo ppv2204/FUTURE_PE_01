@@ -1,0 +1,26 @@
+You are an expert website content writer.
+
+Create service page content for “ButhalaSwargam Cafe” in Guntur.
+
+Services offered:
+- Premium Coffee
+- Snacks
+- Desserts
+- Free WiFi
+- Birthday Celebrations
+- Group Seating
+
+Tone:
+- Friendly
+- Modern
+- Inviting
+
+Generate:
+1. Service names
+2. Short descriptions
+3. Why customers should choose this cafe
+
+Requirements:
+- Use simple and attractive language
+- Keep it website-ready
+- Make it feel local and realistic

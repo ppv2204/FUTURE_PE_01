@@ -1,0 +1,19 @@
+You are an expert marketing copywriter.
+
+Create persuasive CTA sections for “ButhalaSwargam Cafe” in Guntur.
+
+Tone:
+- Friendly
+- Energetic
+- Trustworthy
+
+Generate:
+1. Visit Us CTA
+2. Book a Table CTA
+3. Weekend Offer CTA
+4. Group Celebration CTA
+
+Requirements:
+- Strong call-to-action
+- Short and catchy
+- Website-ready content
